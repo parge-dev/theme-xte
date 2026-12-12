@@ -1,8 +1,5 @@
-# Theme XTE Lite
-
-A lightweight theme and dynamic wallpaper manager built for **Windows 96** (`v3.2.40+`), created by **XTEct and parge dev XTEct did most of coding (XTEct is not on github)**.
-
-Easily apply custom CSS themes live, install them permanently across reboots, and manage animated `.dwp` wallpapers from one simple interface.
+# Theme XTE
+A lightweight theme and dynamic wallpaper manager built for **Windows 96** (`v3.2.40+`), created by **XTEct and parge dev XTEct did most of coding (XTEct is not on github)**. Easily apply custom CSS themes live, install them permanently across reboots, and manage animated `.dwp` wallpapers from one simple interface.
 
 ---
 
@@ -14,10 +11,10 @@ Easily apply custom CSS themes live, install them permanently across reboots, an
 
 ---
 
-## Archive Contents (`theme xte lite.zip`)
+## Archive Contents (`theme xte.zip`)
 ```text
-theme xte lite/
-├── theme-xte-lite.js      # Main Windows 96 GUI application
+theme xte/
+├── theme-xte.js           # Main Windows 96 GUI application
 ├── themes/
 │   └── red.css            # Custom Red Theme (red taskbar, titlebars & green active app tabs)
 └── dwp/
@@ -27,24 +24,23 @@ theme xte lite/
 ---
 
 ## Installation & Usage
-
-1. Download **`theme xte lite.zip`** from the repository.
-2. Upload **`theme xte lite.zip`** into Windows 96 using **`uploader`** in Terminal or by dragging and dropping it into an Explorer window.
-3. Double-click **`theme xte lite.zip`** inside Windows 96 to mount it, then copy the **`theme xte lite`** folder into:
-   ```text
-   C:/user/desktop/dev/apps/theme xte lite/
-   ```
-4. Double-click **`theme-xte-lite.js`** in Explorer (or run it from Terminal):
-   ```bash
-   "C:/user/desktop/dev/apps/theme xte lite/theme-xte-lite.js"
-   ```
+1. Download **`theme xte.zip`** from the repository.
+2. Upload **`theme xte.zip`** into Windows 96 using **`uploader`** in Terminal or by dragging and dropping it into an Explorer window.
+3. Double-click **`theme xte.zip`** inside Windows 96 to mount it, then copy the **`theme xte`** folder into:
+```text
+C:/user/desktop/dev/apps/theme xte/
+```
+4. Double-click **`theme-xte.js`** in Explorer (or run it from Terminal):
+```bash
+"C:/user/desktop/dev/apps/theme xte/theme-xte.js"
+```
 5. Pick a theme from `themes/` and click **Apply & Install Theme**, or pick an animated wallpaper from `dwp/` and click **Install & Open Wallpaper Picker**.
 
 ---
 
 ## Adding Your Own Themes & Wallpapers
-- **Custom CSS Themes:** Drop any `.css` file into the `themes/` folder and reopen **Theme XTE Lite** to see it in the dropdown.
-- **Custom Animated Wallpapers:** Drop any `.dwp` file into the `dwp/` folder and reopen **Theme XTE Lite**.
+- **Custom CSS Themes:** Drop any `.css` file into the `themes/` folder and reopen **Theme XTE** to see it in the dropdown.
+- **Custom Animated Wallpapers:** Drop any `.dwp` file into the `dwp/` folder and reopen **Theme XTE**.
 
 ---
 
