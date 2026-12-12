@@ -49,4 +49,4 @@ theme xte lite/
 ---
 
 ## Author
-Created by **XTEct** for Windows 96.
+Created by **XTEct and parge dev** for Windows 96.
